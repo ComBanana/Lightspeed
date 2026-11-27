@@ -1,0 +1,11 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "combanana2.lightspeed",
+    "name": "Lightspeed",
+    "version": "v0.0.1-alpha.0",
+    "developer": "ComBanana2",
+    "description": ""
+}
